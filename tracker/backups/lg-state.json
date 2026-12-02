@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-11-30T19:52:06.055Z",
-  "_gistSavedAt": "2026-11-25T18:05:26.144Z",
+  "_backupTakenAt": "2026-12-02T03:50:29.533Z",
+  "_gistSavedAt": "2026-12-01T13:24:08.454Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5861,6 +5861,21 @@
           "soy_milk": "2026-11-25T15:53:30.555Z",
           "quest_white_choc_raspberry_bar": "2026-11-25T18:05:25.351Z"
         }
+      },
+      "2026-12-01": {
+        "toggles": {},
+        "counters": {
+          "aldi_purely_fruit_bar_strawberry": 35,
+          "jimmy_dean_protein_blueberry_waffles": 80
+        },
+        "customs": [],
+        "toggleMeta": {},
+        "counterMeta": {
+          "aldi_purely_fruit_bar_strawberry": "2026-12-01T13:24:07.770494+00:00",
+          "jimmy_dean_protein_blueberry_waffles": "2026-12-01T13:24:07.770494+00:00"
+        },
+        "weight": 86.8,
+        "weightMeta": "2026-12-01T12:45:26.314Z"
       }
     },
     "savedItems": [],
@@ -5953,11 +5968,11 @@
       "catalog-cat-supplements": true,
       "profile": true,
       "supplements-water": true,
-      "section-weight-tracker": true,
-      "targets-accumulation": true,
       "details-sync-error-banner": true,
       "details-add-new-item": true,
-      "catalog-ratio": true
+      "catalog-ratio": true,
+      "targets-accumulation": true,
+      "chart-weight-chart": true
     },
     "userCatalog": {
       "items": {
@@ -6039,6 +6054,40 @@
             }
           ],
           "notes": "ACME Smoked Fish (Brooklyn) Wild Caught Smoked Whitefish Spread, 7 oz (198 g) tub, 3.5 servings, kosher parve. LABEL per 2 oz (56 g): 210 kcal, 20 g fat (1 g sat, 0 trans), 40 mg cholesterol, 320 mg sodium, 1 g carb, 0 fiber, 1 g total sugars (1 g added - honey in the mayo), 8 g protein, vitamin D 4 percent DV (~0.8 mcg), calcium 2 percent (~26 mg), iron 0 percent, potassium 4 percent (~188 mg). HIGH CONFIDENCE. LABEL INCONSISTENCY: sodium prints as 320 mg but '9% DV', which would be ~210 mg; the milligram figure was used (320 mg is 14 percent), as the more conservative reading and the one that fits a salty smoked-fish product. kcal not corrected: 8x4 + 20x9 + 1x4 = 216, printed 210. MAYO-HEAVY: ~85 percent of the calories are fat, nearly all canola oil, so this is mostly a fat food that tastes like fish. Mono/poly split (12 / 5.5 g per serving) estimated from canola; OMEGA-3 ~1.7 g per serving is mostly canola ALA, with only ~0.1 g of fish EPA+DHA. Unlabeled micros modeled at ~45 percent smoked whitefish plus egg-yolk mayo. MEDIUM-LOW. PURINES ~25 mg per serving, low-moderate."
+        },
+        "aldi_purely_fruit_bar_strawberry": {
+          "name": "Fruit bar strawberry Purely Fruit (Aldi)",
+          "brand": "Aldi",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 2.8,
+          "p": 0.014285714285714285,
+          "fat": 0,
+          "sf": 0,
+          "transFat": 0,
+          "cholesterol": 0,
+          "sodium": 0.5714285714285714,
+          "carbs": 0.7428571428571429,
+          "fiber": 0.11428571428571428,
+          "sugar": 0.5714285714285714,
+          "addedSugar": 0,
+          "calcium": 0.5714285714285714,
+          "iron": 0.005714285714285714,
+          "potassium": 6.285714285714286,
+          "vitD": 0,
+          "vitC": 0.1,
+          "water": 0.18,
+          "purines": 0.05,
+          "displayUnits": [
+            {
+              "label": "1 bar (35 g)",
+              "amount": 35,
+              "unit": "g",
+              "multiplier": 35,
+              "default": true
+            }
+          ],
+          "notes": "Aldi Purely Fruit Bar, Strawberry, 'made from only 2 fruits', 1.25 oz (35 g). LABEL per bar: 110 kcal, 0 fat, 0 cholesterol, 20 mg sodium, 26 g carb, 4 g fiber, 20 g sugars (0 added), 0 protein, vitD 0, calcium 20 mg, iron 0.2 mg, potassium 220 mg. kcal STORED AT 98, NOT THE LABEL'S 110 (real values over label values): the label charges the 4 g of fruit fiber (pectin) at ~4 kcal/g; recounted at ~2 kcal/g: 22 g net carb x 4 + 4 g fiber x 2 + ~0.5 g protein x 4 = 98. Ingredient list not in the photo. Trace protein 0.5 g restored from the label's 0. MEDIUM confidence on micros beyond the label."
         },
         "almond_powder_tbsp": {
           "name": "Almond powder defatted",
@@ -10773,6 +10822,51 @@
             }
           ],
           "notes": "Jif Simply Crunchy Unsweetened Peanut Butter Spread, 'made with 3 ingredients' (peanuts, under 2 percent palm oil and salt), about 13 servings per jar (~15.5 oz / 440 g). Gluten free, no artificial preservatives, no refrigeration needed. LABEL per 2 Tbsp (33 g): 200 kcal, 17 g fat (3.5 g sat, 0 trans), 0 cholesterol, 45 mg sodium, 7 g carb, 3 g fiber, 2 g total sugars (0 added), 8 g protein, vitD 0, calcium 19 mg, iron 0.5 mg, potassium 205 mg, vitamin E 2 mg, niacin 6 mg. HIGH CONFIDENCE. Not the same product as jif_pb_cup (regular Jif, which has added sugar and hydrogenated oils). kcal NOT CORRECTED, same call as the Planters peanuts and macadamia entries: 8x4 + 17x9 + 4x4 = 201 (label excludes the fiber), printed 200. Peanut fiber is mostly insoluble and poorly fermented, so adding it back at the catalog's ~2 kcal/g would overstate; the true gap is a few kcal, inside rounding. Unlike whole peanuts, grinding breaks the cell walls, so the 'nuts deliver fewer calories than labeled' effect is much smaller for peanut butter. Mono/poly split (8 / 4.5 g per serving) estimated from peanut fat plus a little palm oil; label doesn't list it. Unlabeled micros from USDA chunky peanut butter. MEDIUM. Folate ~30 mcg and magnesium ~53 mg per serving are the notable ones. PURINES ~80 mg/100 g, low-moderate (plant). LOW."
+        },
+        "jimmy_dean_protein_blueberry_waffles": {
+          "name": "Waffles protein blueberry Jimmy Dean (frozen)",
+          "brand": "Jimmy Dean",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 2.875,
+          "p": 0.25,
+          "fat": 0.125,
+          "sf": 0.025,
+          "transFat": 0,
+          "cholesterol": 0.75,
+          "sodium": 4.375,
+          "carbs": 0.2,
+          "fiber": 0.0125,
+          "sugar": 0.0375,
+          "addedSugar": 0.025,
+          "vitD": 0,
+          "calcium": 0.375,
+          "iron": 0.025,
+          "potassium": 1,
+          "water": 0.45,
+          "purines": 0.3,
+          "displayUnits": [
+            {
+              "label": "1 serving, 2 waffles (80 g)",
+              "amount": 80,
+              "unit": "g",
+              "multiplier": 80,
+              "default": true
+            },
+            {
+              "label": "1 waffle (40 g)",
+              "amount": 40,
+              "unit": "g",
+              "multiplier": 40
+            },
+            {
+              "label": "box 8 ct (320 g)",
+              "amount": 320,
+              "unit": "g",
+              "multiplier": 320
+            }
+          ],
+          "notes": "Jimmy Dean Frozen Protein Blueberry Waffles, 11.28 oz, 8 count, 4 servings. From the Walmart listing's panel; ingredients NOT visible. LABEL per 2 waffles (80 g): 230 kcal, 10 g fat (2 sat, 0 trans), 60 mg cholesterol, 350 mg sodium, 16 g carb, 1 g fiber, 3 g sugars (2 added), 20 g protein, vitD 0, calcium 30 mg, iron 2 mg, potassium 80 mg. HIGH CONFIDENCE on the panel. kcal kept at label: 20x4 + 10x9 + 15x4 = 230. PROTEIN SOURCE UNKNOWN: if the ingredient list shows collagen, the catalog's 30 percent collagen downgrade should be applied - check the box. Other micros not modeled. LOW."
         },
         "juice_orange": {
           "name": "Juice orange",
@@ -19043,7 +19137,6 @@
           "label": "Uncategorized"
         }
       ]
-    },
-    "chartRangeDays": 30
+    }
   }
 }
