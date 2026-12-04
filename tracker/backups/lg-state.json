@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-12-03T08:33:46.868Z",
-  "_gistSavedAt": "2026-12-01T13:24:08.454Z",
+  "_backupTakenAt": "2026-12-04T15:34:51.534Z",
+  "_gistSavedAt": "2026-12-04T01:27:42.637Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5876,6 +5876,13 @@
         },
         "weight": 86.8,
         "weightMeta": "2026-12-01T12:45:26.314Z"
+      },
+      "2026-12-03": {
+        "toggles": {},
+        "counters": {},
+        "customs": [],
+        "toggleMeta": {},
+        "counterMeta": {}
       }
     },
     "savedItems": [],
@@ -19137,6 +19144,7 @@
           "label": "Uncategorized"
         }
       ]
-    }
+    },
+    "chartRangeDays": 30
   }
 }
