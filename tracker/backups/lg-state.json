@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-12-05T16:01:15.945Z",
-  "_gistSavedAt": "2026-12-04T01:27:42.637Z",
+  "_backupTakenAt": "2026-12-06T16:03:49.653Z",
+  "_gistSavedAt": "2026-12-06T15:08:42.378Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5883,6 +5883,19 @@
         "customs": [],
         "toggleMeta": {},
         "counterMeta": {}
+      },
+      "2026-12-06": {
+        "toggles": {},
+        "counters": {
+          "quest_apple_pie_bar": 60,
+          "dannon_light_fit_boston_cream": 150
+        },
+        "customs": [],
+        "toggleMeta": {},
+        "counterMeta": {
+          "quest_apple_pie_bar": 1796569721664,
+          "dannon_light_fit_boston_cream": 1796569721665
+        }
       }
     },
     "savedItems": [],
@@ -14940,6 +14953,47 @@
           ],
           "notes": "Label-derived (high confidence) for full pack: kcal, macros, sodium (560mg/pack = HIGH), fiber (3g/pack), iron (15% DV from enriched flour), Ca, K, vit D. Combined hummus + pretzels — single SKU snack pack. Estimated from USDA chickpea + sesame + enriched wheat composition (lower confidence): B-vitamins (B9 high from enrichment), Mg, P, Zn, Se, vit E (from sunflower oil + tahini), water content (~41% — hummus ~65% water, pretzels ~5%, ratio ~60/40 by weight). Purines moderate (~0.4 mg/g — chickpeas contribute most). Hummus ingredients: chickpeas, water, sunflower oil, sesame tahini, sea salt, citric acid, garlic, guar gum, cumin. Pretzel ingredients: enriched wheat flour (iron as ferrous sulfate, niacin, thiamine mononitrate, riboflavin, folic acid), salt, sunflower/canola/rice oil, corn syrup, malt syrup, yeast. Contains wheat, sesame.",
           "brand": "Park Street Deli (Aldi)"
+        },
+        "quest_apple_pie_bar": {
+          "water": 0.1,
+          "phosphorus": 3.33,
+          "magnesium": 0.67,
+          "zinc": 0.025,
+          "selenium": 0.167,
+          "b12": 0.008,
+          "b2": 0.005,
+          "choline": 0.5,
+          "purines": 0.167,
+          "name": "Protein bar Quest apple pie",
+          "brand": "Quest Nutrition",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 2.8333,
+          "p": 0.3333,
+          "fat": 0.1,
+          "sf": 0.0167,
+          "transFat": 0,
+          "cholesterol": 0.0833,
+          "sodium": 3.8333,
+          "carbs": 0.4,
+          "fiber": 0.2167,
+          "sugar": 0.0333,
+          "addedSugar": 0,
+          "sugarAlcohol": 0.1167,
+          "calcium": 2.5,
+          "iron": 0.0067,
+          "potassium": 2,
+          "displayUnits": [
+            {
+              "label": "1 bar (60 g)",
+              "amount": 60,
+              "unit": "g",
+              "default": true,
+              "multiplier": 60
+            }
+          ],
+          "notes": "Quest Protein Bar, Apple Pie, 1 bar (60 g), from the box and Nutrition Facts panel. LABEL per bar: 170 kcal, 6 g fat (1 g sat, 0 trans), 5 mg cholesterol, 230 mg sodium, 24 g total carb, 13 g fiber, 2 g total sugars (0 added), 7 g sugar alcohols, 20 g protein, vitD 0, calcium 150 mg, iron 0.4 mg, potassium 120 mg. HIGH CONFIDENCE on the panel. kcal CHECKED AGAINST REALITY and kept at 170 (Luis wants real values - here they coincide). Rebuild: 20 g protein x 4 = 80, 6 g fat x 9 = 54, net carbs (24 - 13 - 7 = 4 g) x 4 = 16, fiber ~18 kcal (mix of polydextrose ~1 kcal/g and soluble corn fiber ~2 kcal/g plus almond/apple fiber), erythritol ~1.4 = ~169. Unlike the white chocolate raspberry bar this one contains soluble corn fiber, so the fiber is worth more per gram and cancels the polydextrose discount. Almonds ground into the dough, so no whole-nut discount. No collagen. Unlabeled micros copied from quest_mint_choc_chunk_bar. LOW-MEDIUM on micros.",
+          "vitD": 0
         },
         "quest_chips_nacho": {
           "name": "Chips protein Quest nacho",
