@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-12-06T16:03:49.653Z",
-  "_gistSavedAt": "2026-12-06T15:08:42.378Z",
+  "_backupTakenAt": "2026-12-07T20:25:11.639Z",
+  "_gistSavedAt": "2026-12-07T14:03:20.033Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5888,14 +5888,42 @@
         "toggles": {},
         "counters": {
           "quest_apple_pie_bar": 60,
-          "dannon_light_fit_boston_cream": 150
+          "dannon_light_fit_boston_cream": 150,
+          "tofu_firm_half": 0,
+          "soy_milk": 2.5,
+          "david_bar_choc_chip_cookie_dough": 62
+        },
+        "customs": [
+          {
+            "id": "1137831b-2f83-4903-bbc2-b0ed8999fc00",
+            "name": "250kcal 5p",
+            "kcal": 250,
+            "p": 5,
+            "count": 1,
+            "lastModified": "2026-12-06T18:52:42.213Z"
+          }
+        ],
+        "toggleMeta": {},
+        "counterMeta": {
+          "quest_apple_pie_bar": 1796569721664,
+          "dannon_light_fit_boston_cream": 1796569721665,
+          "tofu_firm_half": "2026-12-06T18:53:05.174Z",
+          "soy_milk": "2026-12-06T18:53:50.885Z",
+          "david_bar_choc_chip_cookie_dough": "2026-12-06T20:55:42.580Z"
+        }
+      },
+      "2026-12-07": {
+        "toggles": {},
+        "counters": {
+          "quest_strawberry_protein_milkshake": 426
         },
         "customs": [],
         "toggleMeta": {},
         "counterMeta": {
-          "quest_apple_pie_bar": 1796569721664,
-          "dannon_light_fit_boston_cream": 1796569721665
-        }
+          "quest_strawberry_protein_milkshake": 1796652199245
+        },
+        "neck": 40,
+        "neckMeta": "2026-12-07T14:02:42.116Z"
       }
     },
     "savedItems": [],
@@ -5989,10 +6017,10 @@
       "profile": true,
       "supplements-water": true,
       "details-sync-error-banner": true,
-      "details-add-new-item": true,
       "catalog-ratio": true,
       "targets-accumulation": true,
-      "chart-weight-chart": true
+      "chart-weight-chart": true,
+      "details-add-new-item": true
     },
     "userCatalog": {
       "items": {
@@ -15166,6 +15194,52 @@
             }
           ],
           "notes": "Quest Protein Bar, S'mores, 1 bar (60g). Label per bar: 180 kcal, 7g fat (2.5g sat), 0 trans, 5mg chol, 210mg sodium, 23g total carb, 12g fiber, 1g sugar, 0 added, 7g sugar alcohol (erythritol) => 4g net carb, 21g protein, Vit D 0, Ca 150mg (10%), Iron 0.5mg, K 120mg. Stored carbs 23/fiber 12/sugarAlcohol 7 (nets to 4g digestible). kcal STORED AT LABEL 180 (consistent with David bar precedent; fiber not zeroed, erythritol correctly ~0 kcal). NOTE: label counts the 12g soluble corn fiber at ~1.4 kcal/g; a strict fermentable-fiber treatment at 2 kcal/g would give ~187 kcal. Erythritol ~0.2 kcal/g (~0). Off-label micros ESTIMATED from milk/whey protein isolate + almonds + cocoa: phosphorus ~200mg/bar (HIGH -- protein isolates; relevant to reduced-eGFR history), Mg ~40mg, selenium ~10mcg. LOW-MEDIUM confidence. PURINES ~10mg/bar -- LOW (dairy protein, gout-favorable). CONTAINS milk, almonds (tree nuts); may contain soy, egg, peanut."
+        },
+        "quest_strawberry_protein_milkshake": {
+          "name": "Protein milkshake Quest strawberry",
+          "brand": "Quest Nutrition",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 0.5399,
+          "p": 0.1056,
+          "fat": 0.0094,
+          "sf": 0.0023,
+          "transFat": 0,
+          "cholesterol": 0.0822,
+          "sodium": 0.7042,
+          "carbs": 0.0094,
+          "fiber": 0,
+          "sugar": 0.0047,
+          "addedSugar": 0,
+          "sugarAlcohol": 0,
+          "vitD": 0,
+          "calcium": 2.8404,
+          "iron": 0.0016,
+          "potassium": 0.4225,
+          "water": 0.88,
+          "phosphorus": 2.2183,
+          "magnesium": 0.1408,
+          "zinc": 0.014,
+          "selenium": 0.0705,
+          "b12": 0.0088,
+          "b2": 0.0021,
+          "choline": 0.1761,
+          "displayUnits": [
+            {
+              "label": "1 bottle 414 mL (426 g)",
+              "amount": 426,
+              "unit": "g",
+              "default": true,
+              "multiplier": 426
+            },
+            {
+              "label": "100 ml (103 g)",
+              "amount": 103,
+              "unit": "g",
+              "multiplier": 103
+            }
+          ],
+          "notes": "Quest Protein Milkshake, Strawberry, 1 bottle (414 mL), 1 serving per container. LABEL per bottle: 230 kcal, 4 g fat (1 g sat, 0 trans), 35 mg cholesterol, 300 mg sodium, 4 g carb, 0 fiber, 2 g total sugars (0 added), 45 g protein, vitD 0, calcium 1210 mg, iron 0.7 mg, potassium 180 mg. Ingredients: ultra-filtered nonfat milk, vegetable oil, natural flavors, sucralose, salt, sodium polyphosphate, lecithin, gellan gum, trisodium phosphate. HIGH CONFIDENCE on the panel. kcal CHECKED: 45x4 + 4x9 + 4x4 = 232, label's 230 kept (no fiber, sugar alcohols, collagen or whole nuts to correct). Weight 426 g assumes ~1.03 g/mL (414 mL), an estimate. Unlabeled micros (phosphorus, magnesium, zinc, selenium, B12, B2, choline, purines) scaled from nurri_vanilla_milk_shake by protein (1.5x per bottle), same ultra-filtered milk base. LOW-MEDIUM on those."
         },
         "quest_white_choc_raspberry_bar": {
           "water": 0.1,
