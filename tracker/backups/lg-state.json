@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-12-07T20:25:11.639Z",
-  "_gistSavedAt": "2026-12-07T14:03:20.033Z",
+  "_backupTakenAt": "2026-12-08T19:14:08.469Z",
+  "_gistSavedAt": "2026-12-08T18:48:48.731Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5924,6 +5924,38 @@
         },
         "neck": 40,
         "neckMeta": "2026-12-07T14:02:42.116Z"
+      },
+      "2026-12-08": {
+        "toggles": {},
+        "counters": {
+          "nurri_vanilla_milk_shake": 338,
+          "egg_fried": 92,
+          "natures_own_keto_bread": 56,
+          "dannon_light_fit_boston_cream": 150,
+          "ketchup_heinz_packet": 36
+        },
+        "customs": [
+          {
+            "id": "44625b94-d4ab-4832-b61d-d0343411cbb8",
+            "name": "300kcal 6p",
+            "kcal": 300,
+            "p": 6,
+            "count": 1,
+            "lastModified": "2026-12-08T13:13:24.105Z"
+          }
+        ],
+        "toggleMeta": {},
+        "counterMeta": {
+          "nurri_vanilla_milk_shake": "2026-12-08T13:12:49.691Z",
+          "egg_fried": "2026-12-08T18:15:45.553Z",
+          "natures_own_keto_bread": "2026-12-08T18:15:56.311Z",
+          "dannon_light_fit_boston_cream": "2026-12-08T18:16:03.611Z",
+          "ketchup_heinz_packet": "2026-12-08T18:16:16.878Z"
+        },
+        "neck": 40,
+        "neckMeta": "2026-12-08T13:12:37.122Z",
+        "weight": 96.7,
+        "weightMeta": "2026-12-08T13:12:45.251Z"
       }
     },
     "savedItems": [],
@@ -6017,10 +6049,9 @@
       "profile": true,
       "supplements-water": true,
       "details-sync-error-banner": true,
-      "catalog-ratio": true,
       "targets-accumulation": true,
-      "chart-weight-chart": true,
-      "details-add-new-item": true
+      "details-add-new-item": true,
+      "catalog-ratio": true
     },
     "userCatalog": {
       "items": {
