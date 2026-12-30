@@ -1,6 +1,6 @@
 {
-  "_backupTakenAt": "2026-12-29T15:32:46.970Z",
-  "_gistSavedAt": "2026-12-08T18:48:48.731Z",
+  "_backupTakenAt": "2026-12-30T14:49:46.234Z",
+  "_gistSavedAt": "2026-12-30T14:18:29.949Z",
   "user": "lg",
   "state": {
     "activeDate": "2026-05-15",
@@ -5956,6 +5956,36 @@
         "neckMeta": "2026-12-08T13:12:37.122Z",
         "weight": 96.7,
         "weightMeta": "2026-12-08T13:12:45.251Z"
+      },
+      "2026-12-29": {
+        "toggles": {},
+        "counters": {
+          "magic_spoon_fruity": 60,
+          "slate_ultra_protein_chocolate": 443,
+          "natures_own_keto_bread": 56,
+          "philadelphia_third_less_fat": 23,
+          "quest_apple_pie_bar": 60
+        },
+        "customs": [],
+        "toggleMeta": {},
+        "counterMeta": {
+          "magic_spoon_fruity": 1798558982041,
+          "slate_ultra_protein_chocolate": 1798558982042,
+          "natures_own_keto_bread": 1798578417207,
+          "philadelphia_third_less_fat": 1798578417208,
+          "quest_apple_pie_bar": "2026-12-29T23:06:16.414Z"
+        }
+      },
+      "2026-12-30": {
+        "toggles": {},
+        "counters": {
+          "musashi_milk_choc_brownie_bar": 90
+        },
+        "customs": [],
+        "toggleMeta": {},
+        "counterMeta": {
+          "musashi_milk_choc_brownie_bar": 1798640309297
+        }
       }
     },
     "savedItems": [],
@@ -12374,6 +12404,44 @@
           ],
           "notes": "365 Whole Foods Market dry roasted macadamia nuts, salted. 8 oz (227 g) resealable bag, UPC 099482440213, product of South Africa, kosher, vegetarian. Ingredients are just macadamias and sea salt. LABEL per 1/4 cup (29 g), about 8 servings per container: 210 kcal, 22 g fat (3.5 sat, 0 trans, 17 mono, 0 poly), 0 mg cholesterol, 115 mg sodium, 4 g total carb, 2 g fiber, 1 g total sugars, 0 added sugars, 2 g protein, vitD 0, calcium 0 mg, iron 0.8 mg, potassium 100 mg. HIGH CONFIDENCE on macros. The panel scales to ~724 kcal and 75.9 g fat per 100 g, matching USDA SR Legacy 12132 (macadamia, dry roasted) at 718 kcal / 76.1 g fat almost exactly - the label is USDA-derived, computed with Atwater nut-specific factors 3.47 / 8.37 / 4.07 (7.79x3.47 + 76.08x8.37 + 13.38x4.07 = 718). kcal NOT CORRECTED, same call as the Planters peanuts entry. The label 210 already sits below a net-carb Atwater recompute (2x4 + 22x9 + 2x4 = 214), so there is no fiber double-charge left to strip. Separately: whole tree nuts deliver less metabolizable energy than Atwater predicts because fat stays trapped in intact cell walls - USDA ARS feeding trials put the overestimate at 5 to 32 percent across almonds, cashews, pistachios and walnuts. NO HUMAN STUDY EXISTS FOR MACADAMIA. Being the fattiest common nut the real gap is plausibly at the high end, but nothing is deducted here because the size of the haircut would be invented. If macadamia ever gets measured, this entry is a candidate for revision. CALCIUM CORRECTED from label 0 mg to 70 mg/100 g. USDA gives 85 mg/100 g raw and 70 dry roasted; roasting does not destroy minerals, and 29 g of it would be ~20 mg (2 percent DV), which is above the threshold that rounds to zero. The label's 0 mg looks like a shortcut rather than a real value. MEDIUM CONFIDENCE. POLYUNSATURATED FAT corrected from label 0 g to 1.5 g/100 g (USDA) - a genuine sub-threshold round-down, since 0.44 g in a 29 g serving legitimately prints as 0. OTHER MICROS BACKFILLED, not labeled: minerals from USDA 12131 (raw) since roasting leaves them intact, B vitamins from 12132 (dry roasted) since roasting does destroy some - thiamin especially, which drops from 1.195 to ~0.71 mg/100 g. vitC set to 0 (1.2 mg/100 g raw, gone after roasting). MEDIUM CONFIDENCE. PURINES ~10 mg/100 g, very-low-purine class like all tree nuts. LOW CONFIDENCE, not in standard tables. SODIUM 397 mg/100 g is all added sea salt; raw macadamias are ~5 mg/100 g. UNITS: 1/4 cup = 29 g is the label's own equivalence. A single kernel runs ~2.5-3 g."
         },
+        "magic_spoon_fruity": {
+          "name": "Cereal Magic Spoon fruity protein",
+          "brand": "Magic Spoon",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 4.2105,
+          "p": 0.3421,
+          "fat": 0.2105,
+          "sf": 0.0395,
+          "transFat": 0,
+          "cholesterol": 0.2632,
+          "sodium": 4.7368,
+          "carbs": 0.3947,
+          "fiber": 0.1579,
+          "sugar": 0,
+          "addedSugar": 0,
+          "sugarAlcohol": 0,
+          "vitD": 0,
+          "calcium": 0.5263,
+          "iron": 0.0263,
+          "potassium": 0,
+          "displayUnits": [
+            {
+              "label": "1 cup (38 g)",
+              "amount": 38,
+              "unit": "g",
+              "default": true,
+              "multiplier": 38
+            },
+            {
+              "label": "100 g",
+              "amount": 100,
+              "unit": "g",
+              "multiplier": 100
+            }
+          ],
+          "notes": "Magic Spoon Protein Cereal, Fruity, serving 1 cup (38 g), about 5 per box, from the panel on magicspoon.com. LABEL per 38 g: 160 kcal, 8 g fat (1.5 g sat, 0 trans), 10 mg cholesterol, 180 mg sodium, 15 g carb, 6 g fiber, 0 sugar, 4 g allulose (net carbs card), 13 g protein, vitD 0, calcium 20 mg, iron 1 mg, potassium 0 mg. Ingredients: milk protein isolate, high oleic sunflower oil, prebiotic tapioca fiber, allulose, monk fruit, stevia, tapioca starch, inulin. HIGH CONFIDENCE on the panel. kcal CHECKED: 13x4 + 8x9 + 5 g net carbs x 4 + fiber ~12 + allulose 4x0.4 = ~158, label's 160 kept. Potassium label 0 is likely rounding of a small amount; left at 0. Purines negligible (milk protein). No collagen, no nuts."
+        },
         "mama_cozzi_turkey_pepperoni": {
           "name": "Mama Cozzi's Turkey Pepperoni (Aldi)",
           "category": "items",
@@ -12645,6 +12713,38 @@
           "purines": 0.1,
           "prevCategory": "items",
           "archived": true
+        },
+        "musashi_milk_choc_brownie_bar": {
+          "name": "Protein bar Musashi milk chocolate brownie",
+          "brand": "Musashi",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 3.4444,
+          "p": 0.4556,
+          "fat": 0.0556,
+          "sf": 0.0333,
+          "transFat": 0,
+          "cholesterol": 0.0444,
+          "sodium": 1.7778,
+          "carbs": 0.3,
+          "fiber": 0.0444,
+          "sugar": 0.0222,
+          "addedSugar": 0,
+          "sugarAlcohol": 0.2,
+          "vitD": 0,
+          "calcium": 2.8889,
+          "iron": 0.0244,
+          "potassium": 1.0444,
+          "displayUnits": [
+            {
+              "label": "1 bar (90 g)",
+              "amount": 90,
+              "unit": "g",
+              "default": true,
+              "multiplier": 90
+            }
+          ],
+          "notes": "Musashi High Protein bar, Milk Chocolate Brownie, 1 bar (90 g). LABEL per bar: 310 kcal, 5 g fat (3 g sat, 0 trans), <5 mg cholesterol, 160 mg sodium, 27 g carb, 4 g fiber, 2 g total sugars (0 added), 18 g sugar alcohols, 45 g protein, vitD 0, calcium 20% DV (~260 mg), iron 12% DV (~2.2 mg), potassium 2% DV (~94 mg). HIGH CONFIDENCE on the panel. kcal KEPT at 310: 45x4 + 5x9 + 5 g net carbs x 4 + fiber ~6 = 251, rest from the 18 g sugar alcohols (glycerin ~4.3 kcal/g plus erythritol ~0.2; split undisclosed, ~14 g glycerin would close it). PROTEIN DOWNGRADED 45 -> 41 g per the catalog's collagen rule: hydrolysed collagen is 2nd in the protein blend (calcium caseinate, collagen, soy isolate, whey isolate); collagen estimated ~12 g, 30 percent removed (~4 g). The collagen share is an estimate. No whole nuts. Purines low."
         },
         "mushrooms_pampa_jar": {
           "name": "Mushrooms pieces & stems jarred",
@@ -13971,6 +14071,66 @@
             }
           ],
           "notes": "Kingsburg Orchards 'Percinnamon' persimmons (kakis) - the sweet, non-astringent Fuyu type eaten firm, from California; sold in a 908 g bag. No nutrition panel on the bag; values are USDA SR Legacy 09263 (persimmons, Japanese, raw) per 100 g: 70 kcal, 0.58 P, 0.19 fat, 18.59 carb, 3.6 fiber, 12.53 sugar, 80.32 water, 1 Na, 161 K, 7.5 vitC, 81 mcg vitA RAE, 0.355 Mn. HIGH CONFIDENCE on macros, MEDIUM on micros. kcal CORRECTED 70 -> 64.7/100 g: USDA charges the 3.6 g of fiber at the fruit factor of 3.60 kcal/g; recounted at ~2 kcal/g, the same fix as the other fruit entries. UNITS are edible weight (calyx and any peel trimmings removed). USDA's 'medium' is 168 g; the 270 g 'large' unit is what Luis weighed on 2026-11-12. Persimmons are one of the better fruit sources of vitamin A (as beta-carotene) and manganese. PURINES ~5 mg/100 g, very low."
+        },
+        "philadelphia_third_less_fat": {
+          "name": "Cream cheese Philadelphia 1/3 less fat",
+          "brand": "Philadelphia",
+          "category": "items",
+          "defaultMeasuredIn": "g",
+          "kcal": 1.9355,
+          "p": 0.0968,
+          "fat": 0.1613,
+          "sf": 0.1129,
+          "transFat": 0,
+          "cholesterol": 0.6452,
+          "sodium": 3.871,
+          "carbs": 0.0645,
+          "fiber": 0,
+          "sugar": 0.0645,
+          "addedSugar": 0,
+          "sugarAlcohol": 0,
+          "vitD": 0,
+          "calcium": 1.2903,
+          "iron": 0,
+          "potassium": 1.5161,
+          "vitA": 4.5161,
+          "displayUnits": [
+            {
+              "label": "1 tbsp (15.5 g)",
+              "amount": 15.5,
+              "unit": "g",
+              "multiplier": 15.5
+            },
+            {
+              "label": "2 tbsp (31 g)",
+              "amount": 31,
+              "unit": "g",
+              "default": true,
+              "multiplier": 31
+            },
+            {
+              "label": "tub 16 oz (453 g)",
+              "amount": 453,
+              "unit": "g",
+              "multiplier": 453
+            },
+            {
+              "label": "100 g",
+              "amount": 100,
+              "unit": "g",
+              "multiplier": 100
+            }
+          ],
+          "water": 0.53,
+          "phosphorus": 1.07,
+          "magnesium": 0.09,
+          "zinc": 0.005,
+          "selenium": 0.045,
+          "b12": 0.0024,
+          "b2": 0.00242,
+          "choline": 0.27,
+          "purines": 0.05,
+          "notes": "Philadelphia 1/3 Less Fat (reduced fat) cream cheese, 16 oz tub, from the label. LABEL per 2 tbsp (31 g): 60 kcal, 5 g fat (3.5 g sat, 0 trans), 20 mg cholesterol, 120 mg sodium, 2 g carb, 0 fiber, 2 g total sugars (0 added), 3 g protein, vitD 0, calcium 40 mg, iron 0, potassium 0, vitamin A 140 mcg. HIGH CONFIDENCE on the panel; kcal kept (3x4+5x9+2x4=65, label 60 within rounding). Potassium label 0 restored from USDA neufchatel (~152 mg/100 g). Other unlabeled micros copied from cream_cheese. LOW-MEDIUM on those."
         },
         "planters_sea_salt_vinegar_peanuts": {
           "name": "Peanuts sea salt & vinegar Planters",
